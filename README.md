@@ -40,9 +40,9 @@ Before running any project, ensure you have the following installed:
 ### Usage
 
 **Windows:**
-Run the startup script:
+Start the PHP built-in server:
 ```bash
-start.bat
+php -S localhost:8000
 ```
 
 **Linux/Mac:**
