@@ -1,0 +1,20 @@
+{
+	"name": "reminder-agent/openai-php",
+	"description": "AI-powered reminder agent using OpenAI API",
+	"type": "project",
+	"require": {
+		"php": ">=7.4",
+		"vlucas/phpdotenv": "^5.5",
+		"phpmailer/phpmailer": "^7.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"ReminderAgent\\": "src/"
+		}
+	},
+	"authors": [
+		{
+			"name": "Your Name"
+		}
+	]
+}
